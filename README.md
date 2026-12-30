@@ -13,4 +13,4 @@ You'll find a few of my projects pinned below. Some are finished, some are exper
 When I'm not coding, I'm probably exploring something new or coming up with another project idea. ✦
 
 **Find me here:**  
-[LinkedIn](https://www.linkedin.com/in/shristi-sharma-a3a236282L)
+[LinkedIn](https://www.linkedin.com/in/shristi-sharma-a3a236282)
