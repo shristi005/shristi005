@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**shristi005/shristi005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Shristi**
 
-Here are some ideas to get you started:
+I enjoy building things, experimenting with ideas, and figuring out how technology works.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m particularly interested in **software development and AI**, and I like exploring how the two can come together to solve practical problems.
+
+My usual tech stack includes Java, Python, JavaScript, React, Node.js, and a little bit of everything else that catches my curiosity.
+
+You'll find a few of my projects pinned below. Some are finished, some are experiments, and some are ideas I'm still figuring out.
+
+When I'm not coding, I'm probably exploring something new or coming up with another project idea. ✦
+
+**Find me here:**  
+[LinkedIn](https://www.linkedin.com/in/shristi-sharma-a3a236282L)
